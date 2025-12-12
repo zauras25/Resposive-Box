@@ -1,0 +1,96 @@
+/* ---------- Base Styles ---------- */
+body {
+  background-color: #dedede;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  margin: 20px 0;
+}
+
+p {
+  font-size: 25px;
+  text-align: center;
+  margin: 0;
+  padding: 20px 0;
+}
+
+/* ---------- Wrapper ---------- */
+.wrapper {
+  text-align: center; /* center inline-block divs */
+}
+
+/* ---------- Boxes ---------- */
+.wrapper div {
+  display: inline-block;
+  width: 24%;       /* mobile default */
+  margin: 5px;
+  border-radius: 8px;
+  vertical-align: top;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  user-select: none;
+}
+
+/* ---------- Individual Colors ---------- */
+.blue {
+  background-color: #4a90e2;
+}
+
+.green {
+  background-color: #28a745;
+}
+
+.indigo {
+  background-color: #6610f2;
+}
+
+.orange {
+  background-color: #fd7e14;
+}
+
+.pink {
+  background-color: #e83e8c;
+}
+
+.purple {
+  background-color: #6f42c1;
+}
+
+.red {
+  background-color: #dc3545;
+}
+
+.white {
+  background-color: #f8f9fa;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.yellow {
+  background-color: #ffc107;
+  color: #333;
+}
+
+/* ---------- Media Queries ---------- */
+
+/* Tablet view - 772px and above */
+@media all and (min-width: 772px) {
+  .wrapper div {
+    width: 45%;
+    margin: 2.5%;
+  }
+}
+
+/* Large screen - 998px and above */
+@media all and (min-width: 998px) {
+  .wrapper div {
+    width: 30%;
+    margin: 1.5%;
+  }
+}
